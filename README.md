@@ -13,21 +13,21 @@ Portafolio de Steven Rojas: diseño y desarrollo web para negocios en Costa Rica
 
 Es un sitio estático sin bibliotecas JavaScript externas ni almacenamiento de formularios. Vercel publica los cambios del repositorio existente; no se creó un alojamiento alternativo para el portafolio.
 
-## Oferta comercial vigente — 10 de noviembre de 2026
+## Oferta comercial vigente — 14 de diciembre de 2026
 
-Los precios publicados son totales para el alcance descrito. Cada propuesta confirma contenido, entregables, precio y plazo antes de iniciar. No se debe presentar un extra como incluido ni cambiar retroactivamente promociones ya ofrecidas a clientes anteriores.
+Los precios publicados son totales para el alcance descrito, con escalones proporcionados (₡35.000 → ₡69.000 → ₡119.000) que facilitan elegir sin saltos desmedidos. Cada propuesta confirma contenido, entregables, precio y plazo antes de iniciar. No se debe presentar un extra como incluido ni cambiar retroactivamente promociones ya ofrecidas a clientes anteriores.
 
 | Opción | Precio | Diferencia principal | Alcance |
 |---|---:|---|---|
-| Esencial | ₡35.000 | Plantilla adaptada para una presentación breve | Una página, hasta 3 secciones, textos y hasta 6 fotos aportados por el cliente, una ronda de ajustes. |
-| Negocio | ₡79.000 | Página personalizada con servicios o catálogo | Una página de hasta 6 secciones, hasta 12 servicios o productos, galería de hasta 10 fotos, organización de textos breves a partir del material del cliente y dos rondas de ajustes. |
-| Sitio completo | ₡149.000 | Varias páginas con navegación y contenido propio | Hasta 4 páginas, 20 servicios o productos en total, ayuda con textos breves, títulos y descripciones por URL y dos rondas de ajustes. |
+| Esencial | ₡35.000 | Plantilla adaptada para una presentación clara | Una página, hasta 3 secciones, textos, hasta 6 fotos aportados por el cliente, base para Google y una ronda de ajustes. |
+| Negocio | ₡69.000 | Página personalizada con catálogo y WhatsApp inteligente | Una página de hasta 6 secciones, hasta 12 servicios o productos con mensaje personalizado por producto a WhatsApp, galería de hasta 10 fotos, textos breves ordenados, SEO local y dos rondas de ajustes. |
+| Sitio completo | ₡119.000 | Varias páginas con catálogo amplio y SEO por página | Hasta 4 páginas, hasta 24 servicios o productos con categorías o filtros, SEO avanzado por página (títulos, descripciones, sitemap y datos estructurados) y dos rondas de ajustes. |
 
 Negocio se recomienda por su equilibrio para mostrar servicios o productos; no se afirma que sea el más vendido. Los elementos comunes se explican una vez, en lugar de repetir listas de checks equivalentes.
 
 Las tres opciones incluyen adaptación a celular, conexión HTTPS, contacto por WhatsApp y un dominio `.com` estándar disponible más hospedaje básico durante 12 meses. Excluyen nombres premium, otras extensiones y servicios externos de pago. El dominio debe registrarse a nombre del cliente y las cuentas deben permanecer bajo su control. La renovación básica actual de dominio y hospedaje, desde el segundo año, es ₡15.000 anuales. No hay mensualidad obligatoria ni cambios de contenido incluidos después de la entrega. El cliente puede gestionar directamente sus cuentas.
 
-Los catálogos son de consulta con actualizaciones manuales. No incluyen panel de administración, inventario, pagos con tarjeta, reservas automáticas, correo empresarial, redacción desde cero, fotografías ni creación de identidad visual. Las funciones adicionales se presupuestan antes de contratar. Una ronda de ajustes reúne las observaciones sobre el alcance ya acordado; no equivale a un rediseño o alcance nuevo.
+Los catálogos base son de consulta con actualizaciones manuales. La publicidad pagada en redes (Meta Ads), paneles autoadministrables para editar desde el celular, inventario, pagos con tarjeta, reservas automáticas, correo empresarial, redacción desde cero, fotografías y creación de identidad visual tienen un costo aparte y se presupuestan antes de contratar. Una ronda de ajustes reúne las observaciones sobre el alcance ya acordado; no equivale a un rediseño o alcance nuevo.
 
 ### Viabilidad de entrega
 
@@ -39,18 +39,18 @@ No se compromete alojamiento ilimitado, integraciones gratuitas, soporte perpetu
 
 ## Proyectos visibles
 
-Se muestran seis proyectos seleccionados en una sola cuadrícula visible, sin desplegables, carruseles ni botones para descubrir trabajos. El control anterior «Ver 3 proyectos más» pasó desapercibido para Steven; por eso Monster White y Dýnamis aparecen directamente junto con Kyomu en la primera fila de escritorio. El orden completo es Kyomu, Monster White, Dýnamis, Estética Luna, Tropical Pulse y PAASAU. Hay tres columnas en escritorio, dos en tableta y móvil de 390 px, y una en pantallas de 340 px o menos. Las tarjetas compactas conservan las capturas completas, una frase breve y la clasificación de cada proyecto. Ninguna tarjeta depende de una animación de aparición para hacerse visible.
+Se muestran seis proyectos seleccionados en una sola cuadrícula visible, sin desplegables, carruseles ni botones para descubrir trabajos. Los dos primeros puestos corresponden a negocios reales activos (**Lasala Macramé** y **Kyomu**), seguidos por los conceptos y prototipos seleccionados. El orden completo es **Lasala Macramé**, **Kyomu**, **Monster White**, **Dýnamis**, **Estética Luna** y **Tropical Pulse**. Hay tres columnas en escritorio, dos en tableta y móvil de 390 px, y una en pantallas de 340 px o menos. Las tarjetas compactas conservan las capturas completas, una frase breve y la clasificación de cada proyecto. Ninguna tarjeta depende de una animación de aparición para hacerse visible.
 
 | Proyecto | Clasificación | Enlace |
 |---|---|---|
+| Lasala Macramé | Negocio real | https://lasalamacrame.com/ |
 | Kyomu | Negocio real | https://kyomu.vercel.app/ |
+| Monster White | Concepto independiente, sin relación comercial con Monster | https://monster-white.vercel.app/ |
+| Dýnamis | Prototipo de motocross | https://dynamis-five.vercel.app/ |
 | Estética Luna | Prototipo | https://estetica-luna.vercel.app/ |
 | Tropical Pulse | Prototipo, sin pagos reales | https://tropical-pulse.vercel.app/ |
-| Dýnamis | Prototipo de motocross | https://dynamis-five.vercel.app/ |
-| Monster White | Concepto independiente, sin relación comercial con Monster | https://monster-white.vercel.app/ |
-| PAASAU | Proyecto personal en desarrollo | https://paasau.vercel.app/ |
 
-Se retiraron del escaparate FitForce, Harper’s Café y English Practice Hub por la selección comercial actual; no se borraron repositorios ni capturas. El enlace general a GitHub permite explorar el resto del trabajo. Las seis capturas visibles conservan su proporción y muestran interfaces reales completas.
+Se retiró PAASAU (junto con FitForce, Harper’s Café y English Practice Hub) del escaparate por la selección comercial actual; no se borraron repositorios. El enlace general a GitHub permite explorar el resto del trabajo. Las seis capturas visibles conservan su proporción y muestran interfaces reales completas.
 
 Las demostraciones no representan clientes contratantes ni equivalen automáticamente a uno de los paquetes publicados. Los proyectos de aplicaciones muestran capacidades adicionales; un panel, una cuenta de usuario o funciones similares requieren una cotización propia.
 
