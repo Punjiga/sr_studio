@@ -1,19 +1,23 @@
 # SR Studio
 
-Portafolio de Steven Rojas: diseño y desarrollo web para negocios en Costa Rica.
+Portafolio de Steven Rojas: diseño web y publicidad digital para negocios en Costa Rica.
 
 ## Sitio y fuente
 - Producción: https://srstudio.vercel.app/
 - Repositorio: `Punjiga/sr_studio`, rama `main`.
 - `index.html`: contenido, metadatos, proyectos, oferta comercial y contacto.
+- `publicidad/index.html`: servicio de Meta Ads, opción Ads + Landing y ejemplos por sector.
+- `demos/dental/` y `demos/glamping/`: demostraciones interactivas con marcas ficticias.
 - `styles/site.css`: identidad marfil, carbón y lima, con diseño adaptable.
 - `scripts/site.js`: menú, animaciones opcionales y mensaje preparado de WhatsApp.
 - `assets/sr-mark.svg`: monograma vectorial de la marca.
 - `assets/social/source`: capturas originales de los proyectos.
+- `assets/social/optimized`: capturas WebP adaptadas al ancho de pantalla.
+- `assets/fonts`: fuentes locales con sus licencias OFL.
 
 Es un sitio estático sin bibliotecas JavaScript externas ni almacenamiento de formularios. Vercel publica los cambios del repositorio existente; no se creó un alojamiento alternativo para el portafolio.
 
-## Oferta comercial vigente — 14 de diciembre de 2026
+## Oferta comercial vigente — 21 de diciembre de 2026
 
 Los precios publicados son totales para el alcance descrito, con escalones proporcionados (₡35.000 → ₡69.000 → ₡119.000) que facilitan elegir sin saltos desmedidos. Cada propuesta confirma contenido, entregables, precio y plazo antes de iniciar. No se debe presentar un extra como incluido ni cambiar retroactivamente promociones ya ofrecidas a clientes anteriores.
 
@@ -29,6 +33,12 @@ Las tres opciones incluyen adaptación a celular, conexión HTTPS, contacto por 
 
 Los catálogos base son de consulta con actualizaciones manuales. La publicidad pagada en redes (Meta Ads), paneles autoadministrables para editar desde el celular, inventario, pagos con tarjeta, reservas automáticas, correo empresarial, redacción desde cero, fotografías y creación de identidad visual tienen un costo aparte y se presupuestan antes de contratar. Una ronda de ajustes reúne las observaciones sobre el alcance ya acordado; no equivale a un rediseño o alcance nuevo.
 
+### Publicidad digital
+
+La gestión de Meta Ads se cotiza según el objetivo, la preparación de anuncios y el seguimiento. Si el cliente requiere página de campaña, se ofrece Ads + Landing con desarrollo web desde ₡69.000 (pago único). La gestión mensual y el material publicitario se cotizan aparte; el presupuesto de pauta se paga a Meta desde la cuenta del negocio.
+
+La landing pública incluye dos conceptos navegables, **Clara Dental** y **Nido Glamping**, con fotografías ilustrativas y consultas simuladas. Son ejemplos de alcance y diseño. Las simulaciones funcionan en el navegador y no contactan a negocios ni registran citas o reservas.
+
 ### Viabilidad de entrega
 
 El modelo es para sitios informativos y catálogos estáticos. Las tarifas oficiales consultadas el 10/11/2026 sitúan un `.com` estándar aproximadamente en US$11,17 anuales con Cloudflare Registrar o US$11,81 con Porkbun. Los costos del registrador pueden cambiar; no se aplican esos montos a dominios premium ni a promociones condicionadas. El hospedaje de los clientes debe utilizar un proveedor que permita uso comercial. Las opciones gratuitas de alojamiento estático y sus límites se verifican antes de cada entrega; no se debe usar Vercel Hobby para proyectos comerciales de clientes.
@@ -39,7 +49,7 @@ No se compromete alojamiento ilimitado, integraciones gratuitas, soporte perpetu
 
 ## Proyectos visibles
 
-Se muestran seis proyectos seleccionados en una sola cuadrícula visible, sin desplegables, carruseles ni botones para descubrir trabajos. Los dos primeros puestos corresponden a negocios reales activos (**Lasala Macramé** y **Kyomu**), seguidos por los conceptos y prototipos seleccionados. El orden completo es **Lasala Macramé**, **Kyomu**, **Monster White**, **Dýnamis**, **Estética Luna** y **Tropical Pulse**. Hay tres columnas en escritorio, dos en tableta y móvil de 390 px, y una en pantallas de 340 px o menos. Las tarjetas compactas conservan las capturas completas, una frase breve y la clasificación de cada proyecto. Ninguna tarjeta depende de una animación de aparición para hacerse visible.
+Se muestran seis proyectos seleccionados en una sola cuadrícula visible, sin desplegables, carruseles ni botones para descubrir trabajos. Los dos primeros puestos corresponden a negocios reales activos (**Lasala Macramé** y **Kyomu**), seguidos por los conceptos y prototipos seleccionados. El orden completo es **Lasala Macramé**, **Kyomu**, **Monster White**, **Dýnamis**, **Estética Luna** y **Tropical Pulse**. Hay tres columnas en escritorio, dos en tableta y móvil de 390 px, y una en pantallas de 350 px o menos. Las tarjetas compactas conservan las capturas completas, una frase breve y la clasificación de cada proyecto. Ninguna tarjeta depende de una animación de aparición para hacerse visible.
 
 | Proyecto | Clasificación | Enlace |
 |---|---|---|
@@ -56,7 +66,7 @@ Las demostraciones no representan clientes contratantes ni equivalen automática
 
 ## Contacto y privacidad
 
-Instagram y correo son canales visibles. El formulario prepara un mensaje de WhatsApp; el visitante revisa y confirma su envío allí. No envía datos automáticamente ni mantiene una base de respuestas. No probar el formulario enviando mensajes reales durante una revisión del sitio.
+WhatsApp, Instagram y correo son canales visibles. El formulario prepara un mensaje de WhatsApp; el visitante revisa y confirma su envío allí. No envía datos automáticamente ni mantiene una base de respuestas. No probar el formulario enviando mensajes reales durante una revisión del sitio.
 
 Se retiró Clarity hasta disponer de un aviso de privacidad y una configuración apropiados. No presentar el sitio como certificado WCAG sin una evaluación completa.
 
@@ -67,4 +77,3 @@ El historial de Git conserva las versiones anteriores. La rama `backup/portafoli
 ## Comprobaciones al publicar
 
 Revisar precios, dominio, renovación, FAQ y opciones del formulario como una misma oferta. Comprobar navegación, imágenes y ausencia de desbordamiento en escritorio y móvil; seleccionar cada opción sin enviar mensajes. Mantener etiquetas claras para clientes reales, demostraciones y ejercicios independientes.
-

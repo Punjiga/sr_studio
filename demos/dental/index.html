@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7faf7">
+  <meta name="description" content="Demo conceptual de una página para una clínica dental, diseñada por SR Studio para mostrar cómo facilitar consultas de pacientes desde una campaña publicitaria.">
+  <meta name="robots" content="noindex,follow">
+  <title>Clara Dental — Demo conceptual | SR Studio</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/sr-mark.svg">
+  <link rel="stylesheet" href="/demos/demo.css">
+  <script src="/demos/demo.js" defer></script>
+</head>
+<body class="dental">
+  <a class="skip-link" href="#principal">Saltar al contenido</a>
+  <header>
+    <div class="demo-bar">
+      <div class="wrap demo-bar-inner">
+        <span>Demo conceptual · Clínica ficticia</span>
+        <a href="/publicidad/">Volver a SR Studio <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="wrap site-nav">
+      <a class="brand" href="#inicio" aria-label="Clara Dental, inicio">
+        <span class="dental-mark" aria-hidden="true">+</span>
+        <span>clara <span class="brand-detail">dental</span></span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a class="nav-button" href="#consulta">Agendá una cita <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="principal">
+    <section class="wrap hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Odontología integral</p>
+        <h1 id="hero-title">Tu sonrisa,<br> <em>en buenas manos.</em></h1>
+        <p class="hero-intro">Cuidá tu salud dental en un espacio tranquilo, pensado para acompañarte en cada etapa de tu tratamiento.</p>
+        <a class="button" href="#consulta">Solicitá una valoración <span aria-hidden="true">↗</span></a>
+        <span class="hero-note">Empecemos por escuchar lo que necesitás.</span>
+      </div>
+      <figure class="hero-image">
+        <img src="/assets/demos/dental.webp" srcset="/assets/demos/dental-small.webp 560w, /assets/demos/dental.webp 1080w" sizes="(max-width: 760px) calc(100vw - 32px), 48vw" width="1080" height="720" alt="Profesional de odontología sonriente en un consultorio luminoso." fetchpriority="high">
+        <figcaption><span aria-hidden="true">✳</span> Atención cercana, desde tu primera visita.</figcaption>
+      </figure>
+    </section>
+    <section class="wrap services" id="servicios" aria-labelledby="services-title">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow">Cuidamos cada detalle</p>
+          <h2 id="services-title">Lo que podemos hacer por vos.</h2>
+        </div>
+        <p>Un primer paso sencillo para conocer tus opciones y planificar tu atención.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">✳</span>
+          <h3>Limpieza y prevención</h3>
+          <p>Revisión, orientación y cuidado de tu salud bucal.</p>
+          <a href="#consulta" data-option="Limpieza y prevención" aria-label="Consultar sobre limpieza y prevención">Consultar <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">◌</span>
+          <h3>Estética dental</h3>
+          <p>Conversá sobre las alternativas para tu sonrisa.</p>
+          <a href="#consulta" data-option="Estética dental" aria-label="Consultar sobre estética dental">Consultar <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">+</span>
+          <h3>Odontología general</h3>
+          <p>Valoración y orientación para recibir la atención adecuada.</p>
+          <a href="#consulta" data-option="Odontología general" aria-label="Consultar sobre odontología general">Consultar <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+    <section class="wrap conversion" id="consulta" aria-labelledby="contact-title">
+      <div class="conversion-copy reveal">
+        <p class="eyebrow">Tu primera visita</p>
+        <h2 id="contact-title">Conversemos sobre tu sonrisa.</h2>
+        <p>Elegí un servicio para preparar una consulta por WhatsApp y solicitá información sobre disponibilidad.</p>
+        <p class="simulation-note">Este es un ejemplo interactivo. No solicita datos personales ni envía mensajes.</p>
+      </div>
+      <form class="conversion-form" data-demo="dental" action="#consulta">
+        <label for="servicio">¿En qué podemos ayudarte?</label>
+        <select id="servicio">
+          <option value="Valoración general">Valoración general</option>
+          <option value="Limpieza y prevención">Limpieza y prevención</option>
+          <option value="Estética dental">Estética dental</option>
+          <option value="Odontología general">Odontología general</option>
+        </select>
+        <button class="button" type="submit">Ver mensaje de ejemplo <span aria-hidden="true">↗</span></button>
+        <div class="demo-result" role="status" aria-live="polite" aria-atomic="true"></div>
+        <noscript><p>Para probar la vista previa, activá JavaScript. Mensaje de ejemplo: Hola, me gustaría solicitar una valoración.</p></noscript>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <div>
+      <span class="footer-brand">clara <span class="brand-detail">dental</span></span>
+      <p>Marca ficticia e imagen generada. Demo diseñada por SR Studio.</p>
+    </div>
+    <a href="/publicidad/">Quiero una página para mi negocio <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>

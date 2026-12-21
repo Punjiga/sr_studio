@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4e9">
+  <meta name="description" content="Demo conceptual de una página para hotel y glamping, diseñada por SR Studio para mostrar cómo facilitar las consultas de reserva directa.">
+  <meta name="robots" content="noindex,follow">
+  <title>Nido Glamping — Demo conceptual | SR Studio</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/sr-mark.svg">
+  <link rel="stylesheet" href="/demos/demo.css">
+  <script src="/demos/demo.js" defer></script>
+</head>
+<body class="glamping">
+  <a class="skip-link" href="#principal">Saltar al contenido</a>
+  <header>
+    <div class="demo-bar">
+      <div class="wrap demo-bar-inner">
+        <span>Demo conceptual · Alojamiento ficticio</span>
+        <a href="/publicidad/">Volver a SR Studio <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="wrap site-nav">
+      <a class="brand" href="#inicio" aria-label="Nido Glamping, inicio">
+        <span class="glamping-mark" aria-hidden="true">✺</span>
+        <span>nido <span class="brand-detail">glamping</span></span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#experiencia">Experiencia</a>
+        <a class="nav-button" href="#reserva">Reservá directo <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="principal">
+    <section class="wrap hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Escapadas en la naturaleza</p>
+        <h1 id="hero-title">Lejos del ruido.<br> <em>Cerca de todo lo que importa.</em></h1>
+        <p class="hero-intro">Una pausa entre el bosque y las montañas. Despertá sin prisa y viví la naturaleza a tu propio ritmo.</p>
+        <a class="button" href="#reserva">Consultá disponibilidad <span aria-hidden="true">↗</span></a>
+        <span class="hero-note">Reserva con el alojamiento, sin comisiones de plataformas intermediarias.</span>
+      </div>
+      <figure class="hero-image">
+        <img src="/assets/demos/glamping.webp" srcset="/assets/demos/glamping-small.webp 560w, /assets/demos/glamping.webp 1080w" sizes="(max-width: 760px) calc(100vw - 32px), 52vw" width="1080" height="720" alt="Refugio de glamping de madera con terraza, rodeado de bosque tropical y neblina." fetchpriority="high">
+        <figcaption><span aria-hidden="true">✺</span> Un espacio para bajar el ritmo.</figcaption>
+      </figure>
+    </section>
+    <section class="wrap services" id="experiencia" aria-labelledby="services-title">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow">Una estancia distinta</p>
+          <h2 id="services-title">La naturaleza, a tu ritmo.</h2>
+        </div>
+        <p>Pequeños detalles para disfrutar del tiempo que compartís.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">✺</span>
+          <h3>Tu propio refugio</h3>
+          <p>Un alojamiento acogedor y una terraza privada para descansar.</p>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">☉</span>
+          <h3>Mañanas sin prisa</h3>
+          <p>Escuchá el bosque y disfrutá de tu café entre la naturaleza.</p>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">↗</span>
+          <h3>Trato directo</h3>
+          <p>Consultá fechas y condiciones de tu estancia con el alojamiento.</p>
+        </article>
+      </div>
+    </section>
+    <section class="wrap conversion" id="reserva" aria-labelledby="contact-title">
+      <div class="conversion-copy reveal">
+        <p class="eyebrow">Tu próxima escapada</p>
+        <h2 id="contact-title">Hacé espacio para vos.</h2>
+        <p>Elegí las fechas de viaje y prepará una consulta sobre tu estancia. La disponibilidad se confirma directamente con el alojamiento.</p>
+        <p class="simulation-note">Ejemplo interactivo. No reserva fechas, cobra ni envía mensajes.</p>
+      </div>
+      <form class="conversion-form" data-demo="glamping" action="#reserva">
+        <div class="date-grid">
+          <div>
+            <label for="llegada">Llegada</label>
+            <input id="llegada" type="date" required>
+          </div>
+          <div>
+            <label for="salida">Salida</label>
+            <input id="salida" type="date" required>
+          </div>
+        </div>
+        <label for="huespedes">Huéspedes</label>
+        <select id="huespedes">
+          <option value="1 persona">1 persona</option>
+          <option value="2 personas" selected>2 personas</option>
+          <option value="3 personas">3 personas</option>
+          <option value="4 personas">4 personas</option>
+        </select>
+        <button class="button" type="submit">Ver consulta de ejemplo <span aria-hidden="true">↗</span></button>
+        <div class="demo-result" role="status" aria-live="polite" aria-atomic="true"></div>
+        <noscript><p>Para probar la vista previa, activá JavaScript. Mensaje de ejemplo: Hola, quisiera consultar disponibilidad para una estancia.</p></noscript>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <div>
+      <span class="footer-brand">nido <span class="brand-detail">glamping</span></span>
+      <p>Marca ficticia e imagen generada. Demo diseñada por SR Studio.</p>
+    </div>
+    <a href="/publicidad/">Quiero una página para mi negocio <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>
