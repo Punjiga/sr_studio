@@ -69,7 +69,12 @@
     const detalle = form.querySelector('#detalle').value.trim();
     const mensaje = ['Hola, Steven. Soy ' + nombre + ', de ' + negocio + '.', 'Me interesa: ' + select.value + '.', detalle || 'Me gustaría conversar sobre mi proyecto.'].join('\n\n');
     const url = 'https://wa.me/50689862668?text=' + encodeURIComponent(mensaje);
-    document.getElementById('form-feedback').textContent = 'Abriendo WhatsApp con tu mensaje preparado…';
-    window.location.assign(url);
+    const whatsappLink = document.createElement('a');
+    whatsappLink.href = url;
+    whatsappLink.target = '_blank';
+    whatsappLink.rel = 'noopener noreferrer';
+    whatsappLink.textContent = 'Abrir WhatsApp en otra pestaña';
+    document.getElementById('form-feedback').replaceChildren('Tu mensaje está listo. ', whatsappLink);
+    whatsappLink.click();
   });
 })();
