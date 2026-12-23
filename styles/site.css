@@ -1182,3 +1182,21 @@ html.nav-boot .showcase-controls[hidden] { display: flex !important; visibility:
   html.nav-boot .studio-page .nav-links { display: none; }
   html.nav-boot .studio-page .menu-toggle { display: block; }
 }
+
+/* Defer off-screen layout while preserving the native document and anchor navigation. */
+@supports (content-visibility: auto) {
+  .studio-page:not(.campaign-page) main > section:not(.studio-hero) {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 500px;
+  }
+  .studio-page:not(.campaign-page) #proyectos { contain-intrinsic-block-size: auto 820px; }
+  .studio-page:not(.campaign-page) #precios { contain-intrinsic-block-size: auto 900px; }
+  .studio-page:not(.campaign-page) #sobre-mi { contain-intrinsic-block-size: auto 240px; }
+  .studio-page:not(.campaign-page) #contacto { contain-intrinsic-block-size: auto 780px; }
+  @media (max-width: 800px) {
+    .studio-page:not(.campaign-page) #servicios { contain-intrinsic-block-size: auto 650px; }
+    .studio-page:not(.campaign-page) #proyectos { contain-intrinsic-block-size: auto 1080px; }
+    .studio-page:not(.campaign-page) #precios { contain-intrinsic-block-size: auto 1780px; }
+    .studio-page:not(.campaign-page) #contacto { contain-intrinsic-block-size: auto 980px; }
+  }
+}
