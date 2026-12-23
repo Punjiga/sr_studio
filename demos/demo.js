@@ -2,6 +2,7 @@
   const form = document.querySelector("[data-demo]");
   if (!form) return;
 
+  const isEnglish = document.documentElement.lang.toLowerCase().startsWith("en");
   const result = form.querySelector(".demo-result");
   if (form.dataset.demo === "dental") {
     const service = form.elements.servicio;
@@ -13,7 +14,9 @@
     });
     form.addEventListener("submit", event => {
       event.preventDefault();
-      result.textContent = `Mensaje de muestra: Hola, me gustaría consultar sobre ${service.value.toLowerCase()}. ¿Podrían indicarme su disponibilidad?`;
+      result.textContent = isEnglish
+        ? `Sample message: Hello, I'd like to enquire about ${service.value.toLowerCase()}. Could you let me know your availability?`
+        : `Mensaje de muestra: Hola, me gustaría consultar sobre ${service.value.toLowerCase()}. ¿Podrían indicarme su disponibilidad?`;
     });
   }
 
@@ -21,7 +24,7 @@
     const arrival = form.elements.llegada;
     const departure = form.elements.salida;
     const guests = form.elements.huespedes;
-    const formatDate = new Intl.DateTimeFormat("es-CR", {
+    const formatDate = new Intl.DateTimeFormat(isEnglish ? "en-US" : "es-CR", {
       day: "numeric",
       month: "long",
       year: "numeric",
@@ -35,9 +38,11 @@
       const earliest = new Date((arrival.value || arrival.min) + "T00:00:00Z");
       earliest.setUTCDate(earliest.getUTCDate() + 1);
       departure.min = earliest.toISOString().slice(0, 10);
-      departure.setCustomValidity(departure.value && departure.value < departure.min
-        ? "Elegí una fecha de salida posterior a la llegada."
-        : "");
+      const invalidDeparture = departure.value && departure.value < departure.min;
+      const departureMessage = isEnglish
+        ? "Choose a check-out date after your check-in date."
+        : "Elegí una fecha de salida posterior a la llegada.";
+      departure.setCustomValidity(invalidDeparture ? departureMessage : "");
     }
 
     updateDeparture();
@@ -49,7 +54,9 @@
       if (!form.reportValidity()) return;
       const start = formatDate.format(new Date(arrival.value + "T00:00:00Z"));
       const end = formatDate.format(new Date(departure.value + "T00:00:00Z"));
-      result.textContent = `Mensaje de muestra: Hola, quisiera consultar disponibilidad para ${guests.value}, del ${start} al ${end}. ¿Podrían indicarme el precio y las condiciones de reserva directa?`;
+      result.textContent = isEnglish
+        ? `Sample message: Hello, I'd like to check availability for ${guests.value}, from ${start} to ${end}. Could you please share your rates and direct booking terms?`
+        : `Mensaje de muestra: Hola, quisiera consultar disponibilidad para ${guests.value}, del ${start} al ${end}. ¿Podrían indicarme el precio y las condiciones de reserva directa?`;
     });
   }
 

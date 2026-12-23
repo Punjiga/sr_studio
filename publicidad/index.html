@@ -1,26 +1,52 @@
 <!DOCTYPE html>
-<html lang="es-CR">
+<html lang="es-CR" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="light dark">
   <title>Meta Ads y publicidad digital en Costa Rica | SR Studio</title>
   <meta name="description" content="Publicidad en Facebook e Instagram para negocios en Costa Rica. Gestión de campañas, landing pages desde ₡69.000 y demos de páginas para captar consultas.">
   <link rel="canonical" href="https://srstudio.vercel.app/publicidad/">
+  <link rel="alternate" hreflang="es-CR" href="https://srstudio.vercel.app/publicidad/">
+  <link rel="alternate" hreflang="en" href="https://srstudio.vercel.app/en/advertising/">
+  <link rel="alternate" hreflang="x-default" href="https://srstudio.vercel.app/publicidad/">
   <link rel="icon" type="image/svg+xml" href="/assets/sr-mark.svg">
   <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
   <link rel="apple-touch-icon" href="/favicon.png">
-  <meta name="theme-color" content="#f0eee7">
+  <meta name="theme-color" content="#171a16">
   <meta property="og:url" content="https://srstudio.vercel.app/publicidad/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Meta Ads y landing pages | SR Studio">
   <meta property="og:description" content="Publicidad en Facebook e Instagram para negocios en Costa Rica.">
   <meta property="og:image" content="https://srstudio.vercel.app/favicon.png">
   <meta property="og:locale" content="es_CR">
+  <meta property="og:locale:alternate" content="en_US">
   <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles/site.css?v=2">
+  <script>
+    try {
+      const saved = localStorage.getItem('sr-theme');
+      document.documentElement.dataset.theme = saved === 'light' || saved === 'dark' ? saved : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    } catch (_) {}
+  </script>
+  <script>
+    document.documentElement.classList.add('nav-boot');
+    document.addEventListener('DOMContentLoaded', () => document.documentElement.classList.remove('nav-boot'), { once: true });
+  </script>
+  <link rel="preload" href="/assets/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles/site.css?v=3">
+  <script>
+    try {
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !sessionStorage.getItem('sr-intro-v3')) {
+        document.documentElement.classList.add('studio-intro-on');
+        sessionStorage.setItem('sr-intro-v3', '1');
+      }
+    } catch (_) {}
+  </script>
 </head>
-<body class="campaign-page">
+<body class="campaign-page studio-page">
+  <div class="studio-intro" aria-hidden="true">
+    <div class="studio-intro-brand"><img src="/assets/sr-mark.svg" alt="" width="56" height="56"><span>studio.</span><div class="studio-intro-line"></div></div>
+  </div>
   <a class="skip" href="#principal">Saltar al contenido</a>
   <header class="nav-wrap">
     <div class="wrap nav">
@@ -30,31 +56,34 @@
         <a href="/publicidad/" aria-current="page">Publicidad</a>
         <a href="#demos">Demos</a>
         <a href="#opciones">Precios</a>
+        <a class="mobile-contact-link" href="#contacto">Contacto</a>
       </nav>
       <div class="nav-cta">
+        <a class="language-link" href="/en/advertising/" hreflang="en" lang="en" aria-label="EN, English">EN</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar tema de color" hidden><span data-theme-icon aria-hidden="true">☀</span></button>
         <a class="button button-dark" href="https://wa.me/50689862668?text=Hola%2C%20Steven.%20Me%20interesa%20Meta%20Ads." target="_blank" rel="noopener noreferrer">Hablemos <span aria-hidden="true">↗</span></a>
-        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú" hidden><span></span><span></span></button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú"><span></span><span></span></button>
       </div>
     </div>
   </header>
   <main id="principal">
-    <section class="campaign-hero" aria-labelledby="campaign-title">
+    <section class="campaign-hero studio-hero" aria-labelledby="campaign-title">
       <div class="wrap campaign-grid">
         <div class="campaign-copy">
-          <span class="eyebrow">Facebook e Instagram · Costa Rica</span>
-          <h1 id="campaign-title">Meta Ads para <i>tu negocio.</i></h1>
-          <p>Campañas para conectar con nuevos clientes y facilitar sus consultas por WhatsApp.</p>
+          <span class="eyebrow studio-kicker">Meta Ads · Facebook e Instagram</span>
+          <h1 id="campaign-title">Convertí interés <i>en consultas.</i></h1>
+          <p>Publicidad para llegar a nuevos clientes, con una landing o contacto directo por WhatsApp.</p>
           <div class="campaign-actions">
-            <a class="button button-dark" href="https://wa.me/50689862668?text=Hola%2C%20Steven.%20Me%20interesa%20una%20campa%C3%B1a%20de%20Meta%20Ads." target="_blank" rel="noopener noreferrer">Cotizar campaña <span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="#opciones">Ver precios <span aria-hidden="true">↓</span></a>
+            <a class="button button-lime" href="https://wa.me/50689862668?text=Hola%2C%20Steven.%20Me%20interesa%20una%20campa%C3%B1a%20de%20Meta%20Ads." target="_blank" rel="noopener noreferrer">Cotizar campaña <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="#opciones">Ver precios <span aria-hidden="true">↓</span></a>
           </div>
         </div>
 
-        <section class="campaign-examples reveal" id="demos" aria-labelledby="demos-title">
-          <div class="campaign-examples-head"><h2 id="demos-title">Una idea para tu web</h2><span>Demos interactivas</span></div>
-          <div class="campaign-demo-grid">
+        <section class="campaign-examples" id="demos" aria-labelledby="demos-title">
+          <div class="campaign-examples-head"><h2 id="demos-title">Mirá cómo podría verse.</h2><span>2 demos interactivas</span></div>
+          <div class="campaign-visual" data-parallax-zone><div class="campaign-demo-grid" data-parallax>
             <a class="campaign-demo" href="/demos/dental/" target="_blank" rel="noopener noreferrer">
-              <div class="campaign-image"><img src="/assets/demos/dental-small.webp" srcset="/assets/demos/dental-small.webp 560w, /assets/demos/dental.webp 1080w" sizes="(max-width: 380px) 90vw, (max-width: 900px) 46vw, 300px" alt="" width="560" height="373"></div>
+              <div class="campaign-image"><img src="/assets/demos/dental-small.webp" srcset="/assets/demos/dental-small.webp 560w, /assets/demos/dental.webp 1080w" sizes="(max-width: 380px) 90vw, (max-width: 900px) 46vw, 320px" alt="" width="560" height="373"></div>
               <div class="campaign-demo-text"><div><span>Clínica dental</span><h3>Clara Dental</h3></div><span class="campaign-arrow" aria-hidden="true">↗</span></div>
             </a>
             <a class="campaign-demo" href="/demos/glamping/" target="_blank" rel="noopener noreferrer">
@@ -62,25 +91,25 @@
               <div class="campaign-demo-text"><div><span>Reservas directas</span><h3>Nido Glamping</h3></div><span class="campaign-arrow" aria-hidden="true">↗</span></div>
             </a>
           </div>
-          <p class="campaign-caption">Ejemplos conceptuales de marcas ficticias.</p>
+          </div><p class="campaign-caption">Demos conceptuales · Marcas ficticias.</p>
         </section>
       </div>
     </section>
 
     <section class="campaign-plans" id="opciones" aria-labelledby="options-title">
       <div class="wrap">
-        <div class="campaign-section-head reveal"><h2 id="options-title">Servicios y <i>precios.</i></h2><a class="text-link" href="/#precios">Ver otros planes web <span aria-hidden="true">↗</span></a></div>
+        <div class="campaign-section-head reveal"><h2 id="options-title">Dos formas de <i>empezar.</i></h2><a class="text-link" href="/#precios">Ver otros planes web <span aria-hidden="true">↗</span></a></div>
         <div class="campaign-plan-grid">
           <article class="campaign-plan reveal">
             <h3>Gestión de Meta Ads</h3>
             <p class="campaign-price">Cotización mensual</p>
-            <p>Configuración, creación de anuncios y seguimiento de campañas.</p>
+            <p>Preparación de campañas, anuncios y seguimiento según tu objetivo.</p>
             <a class="button button-light" href="https://wa.me/50689862668?text=Hola%2C%20Steven.%20Me%20interesa%20la%20gesti%C3%B3n%20de%20Meta%20Ads%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer">Consultar gestión <span aria-hidden="true">↗</span></a>
           </article>
           <article class="campaign-plan campaign-plan-featured reveal">
             <h3>Meta Ads + Landing</h3>
             <p class="campaign-price">Web desde <strong><span class="currency">₡</span>69.000</strong></p>
-            <p>Página personalizada con WhatsApp, dominio y hospedaje por 12 meses.</p>
+            <p>Una landing a tu medida. Incluye contacto por WhatsApp, dominio y hospedaje por 12 meses.</p>
             <a class="button button-dark" href="https://wa.me/50689862668?text=Hola%2C%20Steven.%20Me%20interesa%20Meta%20Ads%20y%20una%20landing%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer">Cotizar ambos <span aria-hidden="true">↗</span></a>
           </article>
         </div>
@@ -95,6 +124,7 @@
   <footer class="footer">
     <div class="wrap campaign-footer"><span>© <span id="current-year">2026</span> SR Studio · Costa Rica</span><a href="/">Portafolio <span aria-hidden="true">↗</span></a></div>
   </footer>
-  <script src="/scripts/site.js?v=2" defer></script>
+  <script src="/scripts/site.js?v=3" defer></script>
+  <script src="/scripts/preferences.js" defer></script>
 </body>
 </html>

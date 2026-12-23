@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7faf7">
+  <meta name="description" content="A conceptual dental clinic landing page by SR Studio, demonstrating how advertising campaigns can make patient enquiries easier.">
+  <meta name="robots" content="noindex,follow">
+  <title>Clara Dental — Concept demo | SR Studio</title>
+  <link rel="canonical" href="https://srstudio.vercel.app/en/demos/dental/">
+  <link rel="alternate" hreflang="en" href="https://srstudio.vercel.app/en/demos/dental/">
+  <link rel="alternate" hreflang="es-CR" href="https://srstudio.vercel.app/demos/dental/">
+  <link rel="alternate" hreflang="x-default" href="https://srstudio.vercel.app/demos/dental/">
+  <link rel="icon" type="image/svg+xml" href="/assets/sr-mark.svg">
+  <script>
+    try {
+      const saved = localStorage.getItem('sr-theme');
+      document.documentElement.dataset.theme = saved === 'light' || saved === 'dark' ? saved : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    } catch (_) {}
+  </script>
+  <link rel="stylesheet" href="/demos/demo.css?v=3">
+  <script src="/scripts/preferences.js?v=3" defer></script>
+  <script src="/demos/demo.js?v=3" defer></script>
+</head>
+<body class="dental">
+  <a class="skip-link" href="#principal">Skip to content</a>
+  <header>
+    <div class="demo-bar">
+      <div class="wrap demo-bar-inner">
+        <span>Concept demo · Fictional clinic</span>
+        <div class="demo-preferences">
+          <a href="/en/advertising/">Back to SR Studio <span aria-hidden="true">↗</span></a>
+          <a class="language-link" href="/demos/dental/" hreflang="es-CR" lang="es" aria-label="ES, Español">ES</a>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Change color theme" hidden><span data-theme-icon aria-hidden="true">☀</span></button>
+        </div>
+      </div>
+    </div>
+    <div class="wrap site-nav">
+      <a class="brand" href="#inicio" aria-label="Clara Dental, home">
+        <span class="dental-mark" aria-hidden="true">+</span>
+        <span>clara <span class="brand-detail">dental</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#servicios">Services</a>
+        <a class="nav-button" href="#consulta">Book an appointment <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="principal">
+    <section class="wrap hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Comprehensive dental care</p>
+        <h1 id="hero-title">Your smile,<br> <em>in good hands.</em></h1>
+        <p class="hero-intro">Look after your dental health in a welcoming environment with support at every stage of your treatment.</p>
+        <a class="button" href="#consulta">Request a consultation <span aria-hidden="true">↗</span></a>
+        <span class="hero-note">Let's start by listening to your needs.</span>
+      </div>
+      <figure class="hero-image">
+        <img src="/assets/demos/dental.webp" srcset="/assets/demos/dental-small.webp 560w, /assets/demos/dental.webp 1080w" sizes="(max-width: 760px) calc(100vw - 32px), 48vw" width="1080" height="720" alt="A smiling dental professional in a bright consultation room." fetchpriority="high">
+        <figcaption><span aria-hidden="true">✳</span> Thoughtful care from your first visit.</figcaption>
+      </figure>
+    </section>
+    <section class="wrap services" id="servicios" aria-labelledby="services-title">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow">Care in every detail</p>
+          <h2 id="services-title">How we can help you.</h2>
+        </div>
+        <p>A simple first step to explore your options and plan your care.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">✳</span>
+          <h3>Cleaning and prevention</h3>
+          <p>Check-ups, advice and ongoing oral health care.</p>
+          <a href="#consulta" data-option="Cleaning and prevention" aria-label="Enquire about cleaning and prevention">Enquire <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">◌</span>
+          <h3>Cosmetic dentistry</h3>
+          <p>Explore the options available for your smile.</p>
+          <a href="#consulta" data-option="Cosmetic dentistry" aria-label="Enquire about cosmetic dentistry">Enquire <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">+</span>
+          <h3>General dentistry</h3>
+          <p>Assessment and guidance to find the right care for you.</p>
+          <a href="#consulta" data-option="General dentistry" aria-label="Enquire about general dentistry">Enquire <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+    <section class="wrap conversion" id="consulta" aria-labelledby="contact-title">
+      <div class="conversion-copy reveal">
+        <p class="eyebrow">Your first visit</p>
+        <h2 id="contact-title">Let's talk about your smile.</h2>
+        <p>Choose a service to prepare a WhatsApp enquiry and ask about availability.</p>
+        <p class="simulation-note">An interactive example that collects no personal information and sends no messages.</p>
+      </div>
+      <form class="conversion-form" data-demo="dental" action="#consulta">
+        <label for="servicio">How can we help you?</label>
+        <select id="servicio">
+          <option value="General assessment">General assessment</option>
+          <option value="Cleaning and prevention">Cleaning and prevention</option>
+          <option value="Cosmetic dentistry">Cosmetic dentistry</option>
+          <option value="General dentistry">General dentistry</option>
+        </select>
+        <button class="button" type="submit">Preview sample message <span aria-hidden="true">↗</span></button>
+        <div class="demo-result" role="status" aria-live="polite" aria-atomic="true"></div>
+        <noscript><p>Enable JavaScript to try the preview. Sample message: Hello, I'd like to request a dental assessment.</p></noscript>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <div>
+      <span class="footer-brand">clara <span class="brand-detail">dental</span></span>
+      <p>Fictional brand and generated image. Demo designed by SR Studio.</p>
+    </div>
+    <a href="/en/advertising/">I'd like a website for my business <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>

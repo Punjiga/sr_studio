@@ -1,5 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://srstudio.vercel.app/</loc></url>
-  <url><loc>https://srstudio.vercel.app/publicidad/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://srstudio.vercel.app/</loc>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://srstudio.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srstudio.vercel.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srstudio.vercel.app/"/>
+  </url>
+  <url>
+    <loc>https://srstudio.vercel.app/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://srstudio.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srstudio.vercel.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srstudio.vercel.app/"/>
+  </url>
+  <url>
+    <loc>https://srstudio.vercel.app/publicidad/</loc>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://srstudio.vercel.app/publicidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srstudio.vercel.app/en/advertising/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srstudio.vercel.app/publicidad/"/>
+  </url>
+  <url>
+    <loc>https://srstudio.vercel.app/en/advertising/</loc>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://srstudio.vercel.app/publicidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://srstudio.vercel.app/en/advertising/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://srstudio.vercel.app/publicidad/"/>
+  </url>
 </urlset>

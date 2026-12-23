@@ -1,78 +1,144 @@
 <!DOCTYPE html>
-<html lang="es-CR">
+<html lang="es-CR" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="light dark">
   <meta name="description" content="Diseño web y publicidad en Facebook e Instagram para negocios de Costa Rica. Páginas desde ₡35.000 con dominio .com y hospedaje básico por un año.">
   <title>SR Studio — Diseño web y publicidad digital en Costa Rica</title>
   <link rel="canonical" href="https://srstudio.vercel.app/">
+  <link rel="alternate" hreflang="es-CR" href="https://srstudio.vercel.app/">
+  <link rel="alternate" hreflang="en" href="https://srstudio.vercel.app/en/">
+  <link rel="alternate" hreflang="x-default" href="https://srstudio.vercel.app/">
   <link rel="icon" type="image/svg+xml" href="/assets/sr-mark.svg">
   <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
   <link rel="apple-touch-icon" href="/favicon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <meta name="theme-color" content="#f0eee7">
+  <meta name="theme-color" content="#171a16">
   <meta property="og:url" content="https://srstudio.vercel.app/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="SR Studio — Diseño web y publicidad digital">
   <meta property="og:description" content="Páginas web que facilitan el contacto y campañas de publicidad para negocios en Costa Rica.">
   <meta property="og:image" content="https://srstudio.vercel.app/favicon.png">
   <meta property="og:locale" content="es_CR">
+  <meta property="og:locale:alternate" content="en_US">
   <meta name="author" content="Steven Rojas">
   <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles/site.css?v=2">
+  <script>
+    try {
+      const saved = localStorage.getItem('sr-theme');
+      document.documentElement.dataset.theme = saved === 'light' || saved === 'dark' ? saved : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    } catch (_) {}
+  </script>
+  <script>
+    document.documentElement.classList.add('nav-boot');
+    document.addEventListener('DOMContentLoaded', () => document.documentElement.classList.remove('nav-boot'), { once: true });
+  </script>
+  <link rel="preload" href="/assets/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles/site.css?v=3">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"SR Studio","url":"https://srstudio.vercel.app/","areaServed":{"@type":"Country","name":"Costa Rica"},"description":"Diseño y desarrollo web y publicidad digital.","founder":{"@type":"Person","name":"Steven Rojas"},"sameAs":["https://github.com/Punjiga","https://www.instagram.com/sr.studio.cr/"]}</script>
+  <script>
+    try {
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !sessionStorage.getItem('sr-intro-v3')) {
+        document.documentElement.classList.add('studio-intro-on');
+        sessionStorage.setItem('sr-intro-v3', '1');
+      }
+    } catch (_) {}
+  </script>
 </head>
-<body>
+<body class="studio-page">
+  <div class="studio-intro" aria-hidden="true">
+    <div class="studio-intro-brand"><img src="/assets/sr-mark.svg" alt="" width="56" height="56"><span>studio.</span><div class="studio-intro-line"></div></div>
+  </div>
   <a class="skip" href="#principal">Saltar al contenido</a>
   <header class="nav-wrap">
     <div class="wrap nav">
       <a class="logo" href="/" aria-label="SR Studio, inicio"><span class="logo-mark"><img src="/assets/sr-mark.svg" alt="" width="40" height="40"></span><b>studio.</b></a>
       <nav id="nav-links" class="nav-links" aria-label="Navegación principal">
         <a href="#servicios">Servicios</a><a href="/publicidad/">Publicidad</a><a href="#proyectos">Proyectos</a><a href="#precios">Planes</a>
+        <a class="mobile-contact-link" href="#contacto">Contacto</a>
       </nav>
       <div class="nav-cta">
+        <a class="language-link" href="/en/" hreflang="en" lang="en" aria-label="EN, English">EN</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar tema de color" hidden><span data-theme-icon aria-hidden="true">☀</span></button>
         <a class="button button-dark" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a>
-        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú" hidden><span></span><span></span></button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú"><span></span><span></span></button>
       </div>
     </div>
   </header>
   <main id="principal">
-    <section class="hero" id="inicio" aria-labelledby="hero-title">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <span class="eyebrow hero-kicker">Estudio digital · Costa Rica</span>
-          <h1 id="hero-title">Tu negocio merece <i>una buena web.</i></h1>
-          <div class="hero-intro"><p>Diseño web y publicidad para que más personas encuentren tu negocio y te contacten.</p></div>
+    <section class="hero studio-hero" id="inicio" aria-labelledby="hero-title">
+      <div class="wrap studio-hero-grid">
+        <div class="studio-hero-copy">
+          <span class="eyebrow studio-kicker">Diseño web + Meta Ads · Costa Rica</span>
+          <h1 id="hero-title">Hacé que tu negocio <i>destaque.</i></h1>
+          <p>Webs con personalidad y campañas que acercan tu negocio a más personas.</p>
           <div class="hero-buttons">
-            <a href="#precios" class="button button-dark">Ver planes web <span aria-hidden="true">↗</span></a>
-            <a href="/publicidad/" class="button button-light">Explorar publicidad <span aria-hidden="true">↗</span></a>
+            <a href="#proyectos" class="button button-lime">Ver proyectos <span aria-hidden="true">↗</span></a>
+            <a href="#precios" class="button button-ghost">Ver planes <span aria-hidden="true">↓</span></a>
           </div>
-          <p class="hero-caption">Páginas desde <strong>₡35.000</strong></p>
+          <p class="studio-hero-note">Diseño independiente. Páginas desde <strong>₡35.000.</strong></p>
         </div>
-        <a class="hero-project" href="https://lasalamacrame.com/" target="_blank" rel="noopener noreferrer">
-          <div class="hero-project-frame"><img src="/assets/social/optimized/lasala-800.webp" srcset="/assets/social/optimized/lasala-480.webp 480w, /assets/social/optimized/lasala-800.webp 800w" sizes="(max-width: 800px) calc(100vw - 52px), 580px" alt="Sitio de Lasala Macramé, con una colección de arte textil y un diseño editorial." width="1520" height="648" fetchpriority="high" decoding="async"></div>
-          <span class="hero-project-caption"><span><strong>Lasala Macramé</strong><small>Proyecto real</small></span><span class="hero-project-visit">Visitar web <span aria-hidden="true">↗</span></span></span>
-        </a>
+        <section class="showcase" data-carousel data-autoplay aria-label="Carrusel de proyectos destacados">
+          <div class="showcase-top"><span><span class="showcase-dot" aria-hidden="true"></span> Proyectos destacados</span></div>
+          <div class="showcase-stage" data-parallax-zone>
+            <div class="showcase-aura" aria-hidden="true"></div>
+            <div class="showcase-depth" data-parallax>
+          <article class="showcase-slide" data-slide data-slide-name="Lasala Macramé">
+            <a class="showcase-link" href="https://lasalamacrame.com/" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-browser">
+                <div class="showcase-chrome" aria-hidden="true"><span class="showcase-dots"><i></i><i></i><i></i></span><span class="showcase-address">lasalamacrame.com</span><span class="showcase-chrome-arrow">↗</span></div>
+                <img src="/assets/social/optimized/lasala-800.webp" srcset="/assets/social/optimized/lasala-480.webp 480w, /assets/social/optimized/lasala-800.webp 800w" sizes="(max-width: 800px) 86vw, 570px" width="1520" height="648" alt="Portada editorial del catálogo de Lasala Macramé." decoding="async" fetchpriority="high">
+              </div>
+              <div class="showcase-meta"><div><span>Negocio real · Arte textil</span><h2>Lasala Macramé</h2></div><span class="showcase-visit">Visitar proyecto <span aria-hidden="true">↗</span></span></div>
+            </a>
+          </article>
+          <article class="showcase-slide" data-slide data-slide-name="Kyomu" hidden>
+            <a class="showcase-link" href="https://kyomu.vercel.app/" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-browser">
+                <div class="showcase-chrome" aria-hidden="true"><span class="showcase-dots"><i></i><i></i><i></i></span><span class="showcase-address">kyomu.vercel.app</span><span class="showcase-chrome-arrow">↗</span></div>
+                <img src="/assets/social/optimized/kyomu-800.webp" srcset="/assets/social/optimized/kyomu-480.webp 480w, /assets/social/optimized/kyomu-800.webp 800w" sizes="(max-width: 800px) 86vw, 570px" width="1518" height="643" alt="Menú digital de Kyomu para conocer sus platos de sushi." decoding="async" fetchpriority="low">
+              </div>
+              <div class="showcase-meta"><div><span>Negocio real · Gastronomía</span><h2>Kyomu</h2></div><span class="showcase-visit">Visitar proyecto <span aria-hidden="true">↗</span></span></div>
+            </a>
+          </article>
+          <article class="showcase-slide" data-slide data-slide-name="Dýnamis" hidden>
+            <a class="showcase-link" href="https://dynamis-five.vercel.app/" target="_blank" rel="noopener noreferrer">
+              <div class="showcase-browser">
+                <div class="showcase-chrome" aria-hidden="true"><span class="showcase-dots"><i></i><i></i><i></i></span><span class="showcase-address">dynamis-five.vercel.app</span><span class="showcase-chrome-arrow">↗</span></div>
+                <img src="/assets/social/optimized/dynamis-800.webp" srcset="/assets/social/optimized/dynamis-480.webp 480w, /assets/social/optimized/dynamis-800.webp 800w" sizes="(max-width: 800px) 86vw, 570px" width="1513" height="645" alt="Concepto de motocross Dýnamis con tipografía y fotografía deportiva." decoding="async" fetchpriority="low">
+              </div>
+              <div class="showcase-meta"><div><span>Concepto · Motocross</span><h2>Dýnamis</h2></div><span class="showcase-visit">Visitar proyecto <span aria-hidden="true">↗</span></span></div>
+            </a>
+          </article>
+            </div>
+          </div>
+          <div class="showcase-controls" data-carousel-controls hidden>
+            <div class="showcase-progress"><span data-carousel-status aria-hidden="true">01 / 03</span><div class="showcase-progress-track" aria-hidden="true"><i data-carousel-progress></i></div></div>
+            <div class="showcase-buttons"><button type="button" class="showcase-control showcase-play" data-carousel-toggle aria-label="Pausar reproducción">Pausar</button><button type="button" class="showcase-control" data-carousel-prev aria-label="Proyecto anterior">←</button><button type="button" class="showcase-control" data-carousel-next aria-label="Proyecto siguiente">→</button></div>
+            <span class="sr-only" data-carousel-live role="status"></span>
+          </div>
+        </section>
       </div>
+      <a href="#servicios" class="studio-scroll"><span aria-hidden="true">↓</span> Descubrí lo que podemos hacer</a>
     </section>
 
     <section class="services-section" id="servicios" aria-labelledby="servicios-title">
       <div class="wrap">
         <div class="services-head reveal">
-          <h2 id="servicios-title">¿Cómo puedo <i>ayudarte?</i></h2>
+          <h2 id="servicios-title">Ideas que se vuelven <i>digitales.</i></h2><p>Todo lo que necesitás para presentar tu negocio y facilitar el contacto.</p>
         </div>
         <div class="service-grid">
           <article class="service-card reveal">
-            <h3>Diseño web</h3><p>Un sitio propio, claro y adaptable a celulares.</p>
+            <h3>Diseño web</h3><p>Una web a tu medida, con diseño propio, servicios y contacto directo.</p>
             <a class="text-link" href="#precios">Ver planes web <span aria-hidden="true">↗</span></a>
           </article>
           <article class="service-card service-card-featured reveal">
-            <h3>Publicidad · Meta Ads</h3><p>Anuncios en Facebook e Instagram.</p>
+            <h3>Meta Ads</h3><p>Campañas de Facebook e Instagram conectadas con tu web o WhatsApp.</p>
             <a class="text-link" href="/publicidad/">Ver publicidad y demos <span aria-hidden="true">↗</span></a>
           </article>
           <article class="service-card reveal">
-            <h3>Soluciones a medida</h3><p>Catálogos, reservas y funciones especiales.</p>
+            <h3>Soluciones a medida</h3><p>Catálogos, reservas y herramientas que simplifican tu día a día.</p>
             <a class="text-link" href="#contacto">Consultar proyecto <span aria-hidden="true">↗</span></a>
           </article>
         </div>
@@ -82,18 +148,18 @@
     <section class="section" id="proyectos" aria-labelledby="titulo-proyectos">
       <div class="wrap">
         <div class="section-heading reveal">
-          <h2 id="titulo-proyectos">Proyectos <i>seleccionados.</i></h2>
+          <h2 id="titulo-proyectos">Trabajo que <i>podés explorar.</i></h2><p>Una muestra de proyectos reales y conceptos de diseño.</p>
         </div>
         <div class="portfolio-grid">
           <article class="portfolio-card reveal">
             <a class="portfolio-link" href="https://lasalamacrame.com/" target="_blank" rel="noopener noreferrer">
-              <div class="portfolio-shot"><img src="/assets/social/optimized/lasala-800.webp" srcset="/assets/social/optimized/lasala-480.webp 480w, /assets/social/optimized/lasala-800.webp 800w" sizes="(max-width: 350px) calc(100vw - 28px), (max-width: 800px) 45vw, (max-width: 1320px) 30vw, 400px" alt="Catálogo editorial de arte textil de Lasala Macramé." loading="lazy" decoding="async" width="1520" height="648"></div>
+              <div class="portfolio-shot"><img src="/assets/social/optimized/lasala-800.webp" srcset="/assets/social/optimized/lasala-480.webp 480w, /assets/social/optimized/lasala-800.webp 800w" sizes="(max-width: 600px) 90vw, (max-width: 900px) 45vw, 600px" alt="Catálogo editorial de arte textil de Lasala Macramé." loading="lazy" decoding="async" width="1520" height="648"></div>
               <div class="portfolio-info"><div><span class="portfolio-kind">Negocio real</span><h3>Lasala Macramé</h3></div><span class="portfolio-visit" aria-hidden="true">↗</span></div>
             </a>
           </article>
           <article class="portfolio-card reveal">
             <a class="portfolio-link" href="https://kyomu.vercel.app/" target="_blank" rel="noopener noreferrer">
-              <div class="portfolio-shot"><img src="/assets/social/optimized/kyomu-800.webp" srcset="/assets/social/optimized/kyomu-480.webp 480w, /assets/social/optimized/kyomu-800.webp 800w" sizes="(max-width: 350px) calc(100vw - 28px), (max-width: 800px) 45vw, (max-width: 1320px) 30vw, 400px" alt="Menú digital de Kyomu, con platos de sushi." loading="lazy" decoding="async" width="1518" height="643"></div>
+              <div class="portfolio-shot"><img src="/assets/social/optimized/kyomu-800.webp" srcset="/assets/social/optimized/kyomu-480.webp 480w, /assets/social/optimized/kyomu-800.webp 800w" sizes="(max-width: 600px) 90vw, (max-width: 900px) 45vw, 600px" alt="Menú digital de Kyomu, con platos de sushi." loading="lazy" decoding="async" width="1518" height="643"></div>
               <div class="portfolio-info"><div><span class="portfolio-kind">Negocio real</span><h3>Kyomu</h3></div><span class="portfolio-visit" aria-hidden="true">↗</span></div>
             </a>
           </article>
@@ -122,7 +188,7 @@
             </a>
           </article>
         </div>
-        <p class="project-transparency">Los conceptos y prototipos son demostraciones independientes de SR Studio, sin afiliación a Monster.</p>
+        <p class="project-transparency">Los conceptos y prototipos son proyectos independientes de SR Studio. Monster White es un ejercicio de diseño sin afiliación a la marca.</p>
         <a class="text-link portfolio-more" href="/publicidad/#demos">Ver demos por sector <span aria-hidden="true">↗</span></a>
       </div>
     </section>
@@ -216,6 +282,7 @@
       <div class="footer-right"><a href="/publicidad/">Publicidad digital ↗</a><a href="#preguntas">Preguntas frecuentes ↗</a><a href="https://www.instagram.com/sr.studio.cr/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="#inicio">Volver arriba ↑</a></div>
     </div><div class="footer-bottom"><span>© <span id="current-year">2026</span> SR Studio · Steven Rojas</span><span>Desde Costa Rica</span></div></div>
   </footer>
-  <script src="/scripts/site.js?v=2" defer></script>
+  <script src="/scripts/site.js?v=3" defer></script>
+  <script src="/scripts/preferences.js" defer></script>
 </body>
 </html>

@@ -1,15 +1,27 @@
 <!DOCTYPE html>
-<html lang="es-CR">
+<html lang="es-CR" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f7faf7">
   <meta name="description" content="Demo conceptual de una página para una clínica dental, diseñada por SR Studio para mostrar cómo facilitar consultas de pacientes desde una campaña publicitaria.">
   <meta name="robots" content="noindex,follow">
   <title>Clara Dental — Demo conceptual | SR Studio</title>
+  <link rel="canonical" href="https://srstudio.vercel.app/demos/dental/">
+  <link rel="alternate" hreflang="es-CR" href="https://srstudio.vercel.app/demos/dental/">
+  <link rel="alternate" hreflang="en" href="https://srstudio.vercel.app/en/demos/dental/">
+  <link rel="alternate" hreflang="x-default" href="https://srstudio.vercel.app/demos/dental/">
   <link rel="icon" type="image/svg+xml" href="/assets/sr-mark.svg">
-  <link rel="stylesheet" href="/demos/demo.css">
-  <script src="/demos/demo.js" defer></script>
+  <script>
+    try {
+      const saved = localStorage.getItem('sr-theme');
+      document.documentElement.dataset.theme = saved === 'light' || saved === 'dark' ? saved : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    } catch (_) {}
+  </script>
+  <link rel="stylesheet" href="/demos/demo.css?v=3">
+  <script src="/demos/demo.js?v=3" defer></script>
+  <script src="/scripts/preferences.js" defer></script>
 </head>
 <body class="dental">
   <a class="skip-link" href="#principal">Saltar al contenido</a>
@@ -17,7 +29,7 @@
     <div class="demo-bar">
       <div class="wrap demo-bar-inner">
         <span>Demo conceptual · Clínica ficticia</span>
-        <a href="/publicidad/">Volver a SR Studio <span aria-hidden="true">↗</span></a>
+        <div class="demo-preferences"><a href="/publicidad/">Volver a SR Studio <span aria-hidden="true">↗</span></a><a class="language-link" href="/en/demos/dental/" hreflang="en" lang="en" aria-label="EN, English">EN</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar tema de color" hidden><span data-theme-icon aria-hidden="true">☀</span></button></div>
       </div>
     </div>
     <div class="wrap site-nav">

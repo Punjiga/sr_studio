@@ -7,9 +7,11 @@ Portafolio de Steven Rojas: diseño web y publicidad digital para negocios en Co
 - Repositorio: `Punjiga/sr_studio`, rama `main`.
 - `index.html`: contenido, metadatos, proyectos, oferta comercial y contacto.
 - `publicidad/index.html`: servicio de Meta Ads, opción Ads + Landing y ejemplos por sector.
+- `en/`: versiones en inglés de la portada, publicidad y ambas demos.
 - `demos/dental/` y `demos/glamping/`: demostraciones interactivas con marcas ficticias.
 - `styles/site.css`: identidad marfil, carbón y lima, con diseño adaptable.
-- `scripts/site.js`: menú, animaciones opcionales y mensaje preparado de WhatsApp.
+- `scripts/site.js`: menú, carrusel accesible, parallax, animaciones y mensaje preparado de WhatsApp.
+- `scripts/preferences.js`: selector claro/oscuro, con preferencia guardada localmente.
 - `assets/sr-mark.svg`: monograma vectorial de la marca.
 - `assets/social/source`: capturas originales de los proyectos.
 - `assets/social/optimized`: capturas WebP adaptadas al ancho de pantalla.
@@ -63,6 +65,10 @@ Se muestran seis proyectos seleccionados en una sola cuadrícula visible, sin de
 Se retiró PAASAU (junto con FitForce, Harper’s Café y English Practice Hub) del escaparate por la selección comercial actual; no se borraron repositorios. El enlace general a GitHub permite explorar el resto del trabajo. Las seis capturas visibles conservan su proporción y muestran interfaces reales completas.
 
 Las demostraciones no representan clientes contratantes ni equivalen automáticamente a uno de los paquetes publicados. Los proyectos de aplicaciones muestran capacidades adicionales; un panel, una cuenta de usuario o funciones similares requieren una cotización propia.
+
+## Idiomas y apariencia
+
+La portada, Publicidad y las dos demostraciones tienen versiones estáticas en español e inglés. El selector conduce a la página equivalente y las rutas públicas de ambos idiomas figuran en el sitemap y en las etiquetas de idioma. Al actualizar planes o servicios, revisar las dos versiones. El tema sigue la preferencia del dispositivo hasta que el visitante elige uno; las animaciones se adaptan a movimiento reducido.
 
 ## Contacto y privacidad
 
