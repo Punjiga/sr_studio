@@ -33,15 +33,14 @@
     document.addEventListener('DOMContentLoaded', () => document.documentElement.classList.remove('nav-boot'), { once: true });
   </script>
   <link rel="preload" href="/assets/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles/site.css?v=4">
   <script>
-    try {
-      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !sessionStorage.getItem('sr-intro-v3')) {
-        document.documentElement.classList.add('studio-intro-on');
-        sessionStorage.setItem('sr-intro-v3', '1');
-      }
-    } catch (_) {}
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const root = document.documentElement;
+      root.classList.add('studio-intro-on');
+      window.setTimeout(() => root.classList.remove('studio-intro-on', 'studio-intro-ready'), 4600);
+    }
   </script>
+  <link rel="stylesheet" href="/styles/site.css?v=5">
 </head>
 <body class="campaign-page studio-page">
   <div class="studio-intro" aria-hidden="true">
@@ -124,7 +123,7 @@
   <footer class="footer">
     <div class="wrap campaign-footer"><span>© <span id="current-year">2026</span> SR Studio · Costa Rica</span><a href="/">Portafolio <span aria-hidden="true">↗</span></a></div>
   </footer>
-  <script src="/scripts/site.js?v=3" defer></script>
+  <script src="/scripts/site.js?v=5" defer></script>
   <script src="/scripts/preferences.js" defer></script>
 </body>
 </html>

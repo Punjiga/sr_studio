@@ -36,10 +36,53 @@
   }
 
   const intro = document.querySelector('.studio-intro');
-  if (intro) {
+  const root = document.documentElement;
+
+  if (intro && root.classList.contains('studio-intro-on')) {
+    let deadline;
+
+    function finishIntro() {
+      window.clearTimeout(deadline);
+      root.classList.remove('studio-intro-on', 'studio-intro-ready');
+      document.removeEventListener('focusin', finishIntro);
+      motion.removeEventListener('change', onMotionChange);
+    }
+
+    function beginExit() {
+      if (root.classList.contains('studio-intro-on')) {
+        root.classList.add('studio-intro-ready');
+      }
+    }
+
+    function onMotionChange() {
+      if (motion.matches) finishIntro();
+    }
+
     intro.addEventListener('animationend', (event) => {
-      if (event.target === intro) document.documentElement.classList.remove('studio-intro-on');
+      if (event.target === intro) finishIntro();
     });
+    document.addEventListener('focusin', finishIntro, { once: true });
+    motion.addEventListener('change', onMotionChange);
+    window.addEventListener('pageshow', (event) => {
+      if (event.persisted) finishIntro();
+    });
+
+    const heroImages = Array.from(document.querySelectorAll('.studio-hero img'))
+      .filter((img) => !img.closest('[hidden]'));
+    const imageReady = heroImages.map((img) => {
+      if (typeof img.decode === 'function') return img.decode();
+      if (img.complete) return Promise.resolve();
+      return new Promise((resolve) => {
+        img.addEventListener('load', resolve, { once: true });
+        img.addEventListener('error', resolve, { once: true });
+      });
+    });
+
+    // Let the brand transition breathe while waiting for the visible hero assets.
+    const minimum = new Promise((resolve) => window.setTimeout(resolve, 1100));
+    const fontsReady = document.fonts ? document.fonts.ready : Promise.resolve();
+    Promise.allSettled([minimum, fontsReady, ...imageReady]).then(beginExit);
+    deadline = window.setTimeout(beginExit, 3500);
   }
 
   if (!motion.matches && 'IntersectionObserver' in window) {

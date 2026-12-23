@@ -35,16 +35,15 @@
     document.addEventListener('DOMContentLoaded', () => document.documentElement.classList.remove('nav-boot'), { once: true });
   </script>
   <link rel="preload" href="/assets/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles/site.css?v=4">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"SR Studio","url":"https://srstudio.vercel.app/","areaServed":{"@type":"Country","name":"Costa Rica"},"description":"Diseño y desarrollo web y publicidad digital.","founder":{"@type":"Person","name":"Steven Rojas"},"sameAs":["https://github.com/Punjiga","https://www.instagram.com/sr.studio.cr/"]}</script>
   <script>
-    try {
-      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !sessionStorage.getItem('sr-intro-v3')) {
-        document.documentElement.classList.add('studio-intro-on');
-        sessionStorage.setItem('sr-intro-v3', '1');
-      }
-    } catch (_) {}
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const root = document.documentElement;
+      root.classList.add('studio-intro-on');
+      window.setTimeout(() => root.classList.remove('studio-intro-on', 'studio-intro-ready'), 4600);
+    }
   </script>
+  <link rel="stylesheet" href="/styles/site.css?v=5">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"SR Studio","url":"https://srstudio.vercel.app/","areaServed":{"@type":"Country","name":"Costa Rica"},"description":"Diseño y desarrollo web y publicidad digital.","founder":{"@type":"Person","name":"Steven Rojas"},"sameAs":["https://github.com/Punjiga","https://www.instagram.com/sr.studio.cr/"]}</script>
 </head>
 <body class="studio-page">
   <div class="studio-intro" aria-hidden="true">
@@ -282,7 +281,7 @@
       <div class="footer-right"><a href="/publicidad/">Publicidad digital ↗</a><a href="#preguntas">Preguntas frecuentes ↗</a><a href="https://www.instagram.com/sr.studio.cr/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="#inicio">Volver arriba ↑</a></div>
     </div><div class="footer-bottom"><span>© <span id="current-year">2026</span> SR Studio · Steven Rojas</span><span>Desde Costa Rica</span></div></div>
   </footer>
-  <script src="/scripts/site.js?v=3" defer></script>
+  <script src="/scripts/site.js?v=5" defer></script>
   <script src="/scripts/preferences.js" defer></script>
 </body>
 </html>
